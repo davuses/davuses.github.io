@@ -2,10 +2,8 @@
   "schema_version": 2,
   "owner": "davuses",
   "base_url": "https://davuses.github.io/",
-  "generated_at": "2026-11-28T16:51:15Z",
-  "discovery_warnings": [
-    "maple-and-lanterns: live URL returned HTTP 503"
-  ],
+  "generated_at": "2026-11-29T01:15:02Z",
+  "discovery_warnings": [],
   "sites": [
     {
       "slug": "afterhours-0300",
@@ -25,7 +23,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T21:26:58Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -102,7 +100,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T10:33:07Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -179,7 +177,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:52:08Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -256,7 +254,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -279,7 +277,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:52:14Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -356,7 +354,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -379,10 +377,10 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:59:57Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
-      "http_status": 503,
+      "last_seen": "2026-11-29",
+      "http_status": 200,
       "pages_status": "built",
-      "status": "unreachable",
+      "status": "published",
       "album": {
         "track_count": 6,
         "duration": "12:27",
@@ -436,8 +434,7 @@
             "audio": "/maple-and-lanterns/audio/06_Lanterns_Along_the_River_11PM.mp3"
           }
         ]
-      },
-      "last_checked": "2026-11-28"
+      }
     },
     {
       "slug": "midnight-wangan",
@@ -499,7 +496,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -522,7 +519,7 @@
       "topics": [],
       "pushed_at": "2026-11-26T12:48:32Z",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -599,7 +596,7 @@
       "topics": [],
       "pushed_at": "2026-11-21T19:25:30Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -622,7 +619,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T03:09:52Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -645,7 +642,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:58:17Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -799,7 +796,7 @@
       "topics": [],
       "pushed_at": "2026-11-28T13:02:05Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -822,7 +819,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T22:04:28Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
