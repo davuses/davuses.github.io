@@ -2,7 +2,7 @@
   "schema_version": 2,
   "owner": "davuses",
   "base_url": "https://davuses.github.io/",
-  "generated_at": "2026-11-30T08:11:24Z",
+  "generated_at": "2026-12-01T13:03:56Z",
   "discovery_warnings": [],
   "sites": [
     {
@@ -23,7 +23,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T21:26:58Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -83,6 +83,83 @@
       }
     },
     {
+      "slug": "cedar-and-tide",
+      "url": "https://davuses.github.io/cedar-and-tide/",
+      "path": "/cedar-and-tide/",
+      "title": "Cedar & Tide — Ocean & Forest Lo-Fi Album",
+      "raw_title": "Cedar & Tide — Ocean & Forest Lo-Fi Album",
+      "description": "A 6-track organic ocean-and-forest lo-fi chillhop album walking from mossy coastal pine woods down to the twilight sea, inspired by Kupla, Sleepy Fish, Leavv, and Hiroshi Yoshimura.",
+      "image": "https://davuses.github.io/cedar-and-tide/cover.jpg",
+      "theme_color": "#0c1713",
+      "og_type": "music.album",
+      "kind": "album",
+      "category": "music",
+      "source": "repository",
+      "repository": "https://github.com/davuses/cedar-and-tide",
+      "language": "JavaScript",
+      "topics": [],
+      "pushed_at": "2026-12-01T13:02:05Z",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "http_status": 200,
+      "pages_status": "built",
+      "status": "published",
+      "album": {
+        "track_count": 6,
+        "duration": "14:25",
+        "bpm_range": "74–82 BPM",
+        "arc": "",
+        "cover": "https://davuses.github.io/cedar-and-tide/cover.jpg",
+        "preview_track": 3,
+        "preview_title": "Canopy Light",
+        "preview_audio": "/cedar-and-tide/audio/03_Canopy_Light.mp3",
+        "tracks": [
+          {
+            "num": 1,
+            "title": "Moss Trail",
+            "bpm": 76,
+            "key": "D Dorian",
+            "audio": "/cedar-and-tide/audio/01_Moss_Trail.mp3"
+          },
+          {
+            "num": 2,
+            "title": "Fern Creek",
+            "bpm": 80,
+            "key": "G",
+            "audio": "/cedar-and-tide/audio/02_Fern_Creek.mp3"
+          },
+          {
+            "num": 3,
+            "title": "Canopy Light",
+            "bpm": 82,
+            "key": "F Lydian",
+            "audio": "/cedar-and-tide/audio/03_Canopy_Light.mp3"
+          },
+          {
+            "num": 4,
+            "title": "Mist on the Bluff",
+            "bpm": 75,
+            "key": "A Dorian",
+            "audio": "/cedar-and-tide/audio/04_Mist_on_the_Bluff.mp3"
+          },
+          {
+            "num": 5,
+            "title": "Tidepool Drift",
+            "bpm": 78,
+            "key": "Eb",
+            "audio": "/cedar-and-tide/audio/05_Tidepool_Drift.mp3"
+          },
+          {
+            "num": 6,
+            "title": "Low Tide, Lanterns",
+            "bpm": 74,
+            "key": "C",
+            "audio": "/cedar-and-tide/audio/06_Low_Tide_Lanterns.mp3"
+          }
+        ]
+      }
+    },
+    {
       "slug": "cloudport-chronicles",
       "url": "https://davuses.github.io/cloudport-chronicles/",
       "path": "/cloudport-chronicles/",
@@ -100,7 +177,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T10:33:07Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -177,7 +254,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:52:08Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -254,7 +331,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -277,7 +354,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:52:14Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -354,7 +431,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -377,7 +454,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:59:57Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -496,7 +573,7 @@
       "topics": [],
       "pushed_at": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -519,7 +596,7 @@
       "topics": [],
       "pushed_at": "2026-11-26T12:48:32Z",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -596,7 +673,7 @@
       "topics": [],
       "pushed_at": "2026-11-21T19:25:30Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -619,7 +696,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T03:09:52Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -642,7 +719,7 @@
       "topics": [],
       "pushed_at": "2026-11-24T13:58:17Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published",
@@ -794,9 +871,9 @@
       "repository": "https://github.com/davuses/TurnRiver",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-11-28T13:02:05Z",
+      "pushed_at": "2026-12-01T12:51:43Z",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
@@ -819,7 +896,7 @@
       "topics": [],
       "pushed_at": "2026-11-27T22:04:28Z",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
       "status": "published"
