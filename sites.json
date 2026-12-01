@@ -2,7 +2,7 @@
   "schema_version": 2,
   "owner": "davuses",
   "base_url": "https://davuses.github.io/",
-  "generated_at": "2026-12-01T13:03:56Z",
+  "generated_at": "2026-12-01T16:44:54Z",
   "discovery_warnings": [],
   "sites": [
     {
@@ -26,7 +26,7 @@
       "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
-      "status": "published",
+      "status": "retired",
       "album": {
         "track_count": 6,
         "duration": "13:47",
@@ -103,7 +103,7 @@
       "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
-      "status": "published",
+      "status": "retired",
       "album": {
         "track_count": 6,
         "duration": "14:25",
@@ -180,7 +180,7 @@
       "last_seen": "2026-12-01",
       "http_status": 200,
       "pages_status": "built",
-      "status": "published",
+      "status": "retired",
       "album": {
         "track_count": 6,
         "duration": "13:56",
