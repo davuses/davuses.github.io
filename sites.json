@@ -2,7 +2,7 @@
   "schema_version": 2,
   "owner": "davuses",
   "base_url": "https://davuses.github.io/",
-  "generated_at": "2026-12-10T02:57:47Z",
+  "generated_at": "2026-12-10T19:38:15Z",
   "discovery_warnings": [
     "kokoro-cloud-reader: live URL returned HTTP 404"
   ],
@@ -888,7 +888,7 @@
       "raw_title": "TurnRiver | 6-Max Texas Hold'em Training Studio",
       "description": "6-max 100bb Texas Hold'em training studio with preflop ranges, postflop decision drills, pot odds & call EV math, hand reading, and live table play.",
       "image": "",
-      "theme_color": "",
+      "theme_color": "#070B0A",
       "og_type": "website",
       "kind": "site",
       "category": "apps",
@@ -896,7 +896,7 @@
       "repository": "https://github.com/davuses/TurnRiver",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-09T10:27:21Z",
+      "pushed_at": "2026-12-10T17:35:24Z",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-10",
       "http_status": 200,
