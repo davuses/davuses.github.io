@@ -2,7 +2,7 @@
   "schema_version": 2,
   "owner": "davuses",
   "base_url": "https://davuses.github.io/",
-  "generated_at": "2026-12-18T05:15:03Z",
+  "generated_at": "2026-12-18T14:58:56Z",
   "discovery_warnings": [
     "kokoro-cloud-reader: live URL returned HTTP 404"
   ],
@@ -888,7 +888,7 @@
       "raw_title": "TurnRiver · Free Texas Hold'em",
       "description": "Play free Texas Hold'em right in your browser. Instant solo tables against lively bots, private rooms with friends, 5 guided hands, and quick puzzles.",
       "image": "",
-      "theme_color": "#0B111B",
+      "theme_color": "#0D0B0A",
       "og_type": "website",
       "kind": "guide",
       "category": "writing",
@@ -896,7 +896,7 @@
       "repository": "https://github.com/davuses/TurnRiver",
       "language": "TypeScript",
       "topics": [],
-      "pushed_at": "2026-12-17T22:52:59Z",
+      "pushed_at": "2026-12-18T11:21:36Z",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-18",
       "http_status": 200,
